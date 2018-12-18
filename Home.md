@@ -14,4 +14,4 @@ para explodir o robô, use outra branch
 
 se quiser mexer na minha progamação, crie outra branch e boa sorte!
 
-
+n tente entender a desgraça da Network
