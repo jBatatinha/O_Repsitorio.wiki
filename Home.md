@@ -12,3 +12,6 @@ para a progamação apenas com seguidor de linha, use _(ABC)progamaçãoDoSussel
 
 para explodir o robô, use outra branch
 
+se quiser mexer na minha progamação, crie outra branch e boa sorte!
+
+
